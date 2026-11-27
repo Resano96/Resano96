@@ -24,7 +24,7 @@ Estudié Proyectos de Edificación, hice un máster de Revit y estuve un tiempo 
 
 ## Estadísticas
 
-![Lenguajes](https://metrics.lecoq.io/Resano96?template=classic&base=0&languages=1&languages.limit=6&config.colors.bg_color=0d1117&config.colors.border_color=30363d&config.colors.color=c9d1d9)
+![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=Resano96&layout=compact&langs_count=6&theme=github_dark&hide_border=true)
 
 ## Contacto
 
